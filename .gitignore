@@ -1,0 +1,24 @@
+# 构建产物
+/target
+
+# 敏感配置（含账号密码）
+config.toml
+
+# 本地数据与报告
+/data
+*.db
+
+# 报告产物
+data/report.html
+
+# 编辑器/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,16 @@
+# 推荐使用 `natl login` 交互式生成配置，密码会以混淆格式存储
+# 下方为完整字段示例；手动填写时 password 可填明文，加载时自动识别
+
+base_url = "https://your-newapi-domain.com"
+username = "your_username"
+password = "your_password"          # 存储时自动转为 enc1:<hex> 混淆格式
+page_size = 100
+db_path = "data/logs.db"
+
+# 可选：如果站点开启验证码，可填写预生成的 Access Token 与 user_id
+# access_token = ""
+# user_id = 0
+
+# 可选：只同步某段时间的日志（格式：YYYY-MM-DD）
+# start_date = "2026-06-01"
+# end_date = "2026-06-30"
